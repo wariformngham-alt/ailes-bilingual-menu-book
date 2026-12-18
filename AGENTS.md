@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the public restaurant menu in TanStack Start with client-safe catalog data in src/lib/menu.ts; this menu requires no account or stored customer data.
+- Reference supplied food and book images through src/assets/*.asset.json pointers to avoid committing binary media.
